@@ -1,0 +1,14 @@
+{
+  "name": "Rao Jahanzaib — WordPress & Frontend Developer",
+  "short_name": "Rao Jahanzaib",
+  "description": "Portfolio of Rao Jahanzaib — WordPress & frontend developer and technical SEO specialist.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#2d6cff",
+  "icons": [
+    { "src": "assets/favicon-32.png", "sizes": "32x32", "type": "image/png" },
+    { "src": "assets/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

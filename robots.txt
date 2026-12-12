@@ -1,0 +1,6 @@
+# Rao Jahanzaib — portfolio
+User-agent: *
+Allow: /
+
+# TODO: change this to your real domain before going live
+Sitemap: https://raojahanzaib.dev/sitemap.xml
